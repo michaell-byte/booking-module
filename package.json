@@ -1,0 +1,19 @@
+{
+  "name": "booking-module",
+  "version": "1.0.0",
+  "description": "Module Booking/Reservasi dengan CRUD dan transaksi kompleks (Express + Sequelize + MySQL)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "sequelize": "^6.37.3",
+    "mysql2": "^3.10.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
